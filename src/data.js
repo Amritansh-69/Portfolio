@@ -6,7 +6,7 @@ export const categories = [
     title: 'Blender & 3D Art',
     route: '/work/3d',
     desc: 'Environment assets, character models, and stylised renders built in Blender — from low-poly game-ready meshes to high-detail composited scenes.',
-    tags: ['Blender', '3D Modeling', 'Rigging', 'Texturing', 'Rendering'],
+    tags: ['Blender', '3D Modeling', 'Texturing'],
     projects: ['Environment Assets', 'Character Rigs', 'Motion Graphics', 'Game Meshes'],
   },
   {
